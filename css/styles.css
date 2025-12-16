@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Poppins:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Volkhov:wght@400;700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/google-sans');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+:root {
+	--primary-black: #000;
+	--primary-orange: #f1a501;
+	--priamry-redish: #df6951;
+	--primary-white: #fff;
+	--primary-puple: #dfd7f9;
+}
+html {
+	font-size: 62.5%;
+	overflow-x: hidden;
+}
+body {
+	overflow-x: hidden;
+	font-family: 'Poppins', sans-serif;
+	background: var(--primary-color);
+}
+.header {
+	align-items: center;
+	margin-bottom: 3rem;
+	position: relative;
+}
+.logo {
+	width: 20%;
+	cursor: pointer;
+}
+.flex {
+	display: flex;
+}
+.nav-list {
+	align-items: center;
+	list-style: none;
+	gap: 7rem;
+}
+.nav_link {
+	text-decoration: none;
+	color: var(--primary-black);
+	font-size: 1.5rem;
+}
+.nav_link:hover {
+	color: #f1a501;
+}
+/* Navigator */
+.btn_mobile_nav {
+	border: none;
+	background: none;
+	cursor: pointer;
+	display: none;
+}
+.icon-mobile-nav {
+	height: 4.8rem;
+	width: 4.8rem;
+	color: rgba(24, 30, 75, 1);
+	background: var(--primary-white);
+	border-radius: 50%;
+}
+.icon-mobile-nav[name='close-circle-outline'] {
+	display: none;
+}
+/* **********************************
+HERO SECTION
+********************************** */
+.hero_section {
+	padding: 3rem 9rem;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	align-items: center;
+	/* margin-bottom: 5rem; */
+}
+.hero_subheadling {
+	text-transform: uppercase;
+	color: var(--priamry-redish);
+	font-size: 2rem;
+	margin-bottom: 2.5rem;
+	font-weight: 700;
+}
+.hero_heading {
+	font-size: 6rem;
+	font-family: 'Volkhov', serif;
+	color: rgba(24, 30, 75, 1);
+	margin-bottom: 2rem;
+}
+.hero_paragraph {
+	color: rgba(94, 98, 130, 1);
+	font-size: 1.7rem;
+	margin-bottom: 3rem;
+}
+.hero_image {
+	border-radius: 15px;
+	padding-left: 8rem;
+}
+/* **********************************
+SERVICE SECTION
+********************************** */
+.service_section {
+	padding: 3rem 9rem;
+}
+.services_cta {
+	font-size: 2rem;
+	text-transform: capitalize;
+	color: rgba(94, 98, 130, 1);
+	margin-bottom: 5rem;
+	font-style: italic;
+}
+.service_headline {
+	text-align: center;
+	font-size: 6rem;
+	font-family: 'Volkhov', serif;
+	color: rgba(24, 30, 75, 1);
+	margin-bottom: 3rem;
+}
+.service_grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	margin-bottom: 4rem;
+	gap: 5rem;
+}
+.service_grid span {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+.items6 {
+	background-image: linear-gradient(
+		to bottom,
+		rgb(241, 121, 121),
+		rgb(61, 204, 248)
+	);
+	padding: 1rem 2.5rem;
+	border-radius: 20px;
+}
+.services_image {
+	margin-bottom: 2.5rem;
+	width: 40%;
+	border-radius: 20%;
+}
+.service_subheadline {
+	font-size: 1.7rem;
+	text-transform: capitalize;
+	margin-bottom: 1.5rem;
+	text-align: center;
+	font-weight: bold;
+}
+.service_paragraph {
+	font-size: 1.8rem;
+	line-height: 1.5;
+}
+.service_paragraph li {
+	font-size: 1.5rem;
+	line-height: 2;
+}
+/* **********************************
+DESTINATION SECTION
+********************************** */
+.destination_section {
+	padding: 3rem 9rem;
+}
+.destination_subheading {
+	font-size: 2rem;
+	text-transform: capitalize;
+	color: rgba(94, 98, 130, 1);
+	margin-bottom: 1rem;
+	font-style: italic;
+	margin-bottom: 6rem;
+}
+.destination_grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 3rem;
+}
+.destination_headline {
+	text-align: center;
+	font-size: 6rem;
+	font-family: 'Volkhov', serif;
+	color: rgba(24, 30, 75, 1);
+	margin-bottom: 3rem;
+}
+.image_con {
+	position: relative;
+	overflow: hidden;
+	cursor: pointer;
+	transition: all 0.4s;
+}
+.product_color {
+	background-image: linear-gradient(
+		to bottom,
+		rgb(198, 250, 168),
+		rgb(61, 204, 248)
+	);
+	border-radius: 30px;
+	padding: 10px 10px;
+}
+.product2 {
+	line-height: 2;
+}
+.chinchin_image {
+	width: 40%;
+}
+.image_con:hover {
+	transform: scale(1.1);
+}
+.destination_image {
+	border-radius: 25px;
+	width: 100%;
+}
+.baking_item1 {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 7rem;
+	margin-bottom: 5rem;
+}
+.baking_bread_iamge {
+	width: 30%;
+	border-radius: 20px;
+	transition: all 0.4s;
+}
+.baking_bread_iamge:hover {
+	transform: scale(1.1);
+}
+.details_of_product {
+	margin-top: 1rem;
+	align-items: center;
+	text-align: justify;
+	display: flex;
+	gap: 1rem;
+	font-size: 1.5rem;
+}
+/* **********************************
+TESTIMONIAL SECTION
+********************************** */
+.textimonal_section {
+	padding: 3rem 9rem;
+}
+.testimonials {
+	padding: 3rem 9rem;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 3rem;
+}
+.testimonial_intro {
+	margin-bottom: 3rem;
+	font-family: 'Volkhov', serif;
+	color: rgba(24, 30, 75, 1);
+	font-size: 6rem;
+	text-align: center;
+}
+.header_test_details {
+	font-family: 'Volkhov', serif;
+	color: rgba(24, 30, 75, 1);
+	margin-bottom: 1rem;
+	font-size: 3rem;
+}
+.detail_color {
+	background-image: linear-gradient(
+		to bottom,
+		rgb(198, 250, 168),
+		rgb(61, 204, 248)
+	);
+	padding: 1rem 1.5rem;
+	border-radius: 20px;
+}
+.testimonial_text {
+	font-size: 1.5rem;
+	text-align: justify;
+}
+/* **********************************
+FOOTER SECTION
+/* ***********************************/
+.footer_section {
+	padding: 3rem 9rem;
+}
+.footer {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	justify-content: center;
+	align-items: center;
+}
+.footer_logo {
+	margin-bottom: 2rem;
+	width: 50%;
+}
+.footer_edit {
+	font-size: 2rem;
+	color: rgba(94, 98, 130, 1);
+}
+.footer_box {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.footer_icons_box {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.3rem;
+}
+.footer_media_icon {
+	display: flex;
+	align-items: center;
+	gap: 2rem;
+}
+.media_icon {
+	font-size: 2rem;
+	padding: 1rem 1rem;
+	box-shadow: 0px 5px 6px 2px rgba(213, 217, 245, 0.705);
+	border-radius: 50px;
+	color: #000;
+}
+.media_icon:hover {
+	color: var(--primary-white);
+	background: conic-gradient(
+		from 180deg at 50% 50%,
+		#b8d2f1 0deg,
+		#f289aa 60deg,
+		#c68bf0 106.09deg,
+		#d164da 153.75deg,
+		#c963e8 221.25deg,
+		#bfc2e8 258.75deg,
+		#ffc999 288.75deg,
+		#d0d8c9 315deg,
+		#bad0f1 334.13deg,
+		#ced8cb 358.97deg,
+		rgba(255, 255, 255, 0) 360deg
+	);
+}
