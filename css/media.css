@@ -194,3 +194,28 @@
 		display: none;
 	}
 }
+@media screen and (max-width: 380px) {
+	.hero_heading {
+		font-size: 3.5rem;
+	}
+	.details_of_product {
+		margin-top: 1.5rem;
+	}
+	.destination_grid {
+		gap: 3rem;
+	}
+	.service_paragraph {
+		font-size: 1.2rem;
+		text-align: start;
+	}
+	.service_paragraph {
+		font-size: 1.5rem;
+	}
+	.service_paragraph li {
+		font-size: 1.2rem;
+		line-height: 2;
+	}
+	.nav_link {
+		font-size: 1.5rem;
+	}
+}
